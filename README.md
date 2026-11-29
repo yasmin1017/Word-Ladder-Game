@@ -26,3 +26,12 @@ Development Tools
 C
 Microsoft Visual Studio
 GitHub
+
+How to Run
+Download the source code and dictionary file.
+Open the C file in Visual Studio.
+Make sure the words file is in the program’s working directory.
+Build and run the program.
+Enter a valid five-letter starting word and ending word.
+Change one letter at a time to reach the ending word.
+If you get stuck, enter ? to view possible neighboring words or enter CPU to have the program attempt to solve the remaining ladder.
